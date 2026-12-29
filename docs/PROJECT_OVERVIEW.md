@@ -23,7 +23,7 @@ A laptop-side controller sends a mission to an ESP32. The robot follows a line/t
 6. At home marker, release gripper, send `DELIVERED:<stop>`, and reset.
 
 ## Development history
-The uploaded photographs show an early smaller experimental setup and a later, larger integrated prototype. The exact chronology of each individual photo is not yet labeled, so photos are stored in `assets/development/` without claiming a precise date or phase.
+LIBA went through a first prototype and a larger final prototype. Photos are in `assets/early-prototype/` and `assets/final-prototype/`. See [the development timeline](DEVELOPMENT_TIMELINE.md).
 
 ## Known limitations / verification needed
 - The firmware's multiple-stop command parser exists, but its real behavior should be validated on the robot before describing multi-shelf retrieval as fully working.

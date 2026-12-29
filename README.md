@@ -19,16 +19,41 @@ LIBA is a mobile robotics prototype designed to demonstrate a book-retrieval wor
 
 ## Robot gallery
 
-> Replace or reorder these images after confirming which photos represent the final build and early prototype.
+LIBA was built in two stages.
+
+### Final prototype
 
 <table>
 <tr>
-<td width="50%"><img src="assets/development/photo_05.webp" alt="LIBA robot development photo" width="100%"><br><sub>Robot development — view 1</sub></td>
-<td width="50%"><img src="assets/development/photo_06.webp" alt="LIBA robot development photo" width="100%"><br><sub>Robot development — view 2</sub></td>
+<td width="25%" align="center" valign="top"><img src="assets/final-prototype/photo_01.webp" alt="LIBA final prototype, photo 1" width="100%"></td>
+<td width="25%" align="center" valign="top"><img src="assets/final-prototype/photo_02.webp" alt="LIBA final prototype, photo 2" width="100%"></td>
+<td width="25%" align="center" valign="top"><img src="assets/final-prototype/photo_03.webp" alt="LIBA final prototype, photo 3" width="100%"></td>
+<td width="25%" align="center" valign="top"><img src="assets/final-prototype/photo_04.webp" alt="LIBA final prototype, photo 4" width="100%"></td>
+</tr>
+</table>
+
+### First prototype
+
+The earlier build: the robotic arm on a bench setup, then mounted on a wheeled base.
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="assets/early-prototype/photo_05.webp" alt="LIBA first prototype, photo 5" width="100%"></td>
+<td width="50%" align="center" valign="top"><img src="assets/early-prototype/photo_06.webp" alt="LIBA first prototype, photo 6" width="100%"></td>
 </tr>
 <tr>
-<td><img src="assets/development/photo_07.webp" alt="LIBA robot prototype" width="100%"><br><sub>Prototype testing</sub></td>
-<td><img src="assets/development/photo_11.webp" alt="LIBA robot prototype" width="100%"><br><sub>Prototype — side view</sub></td>
+<td width="50%" align="center" valign="top"><img src="assets/early-prototype/photo_08.webp" alt="LIBA first prototype, photo 8" width="100%"></td>
+<td width="50%" align="center" valign="top"><img src="assets/early-prototype/photo_09.webp" alt="LIBA first prototype, photo 9" width="100%"></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="assets/early-prototype/photo_11.webp" alt="LIBA first prototype, photo 11" width="100%"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><img src="assets/early-prototype/photo_07.webp" alt="LIBA first prototype, photo 7" width="100%"></td>
+<td width="50%" align="center" valign="top"><img src="assets/early-prototype/photo_10.webp" alt="LIBA first prototype, photo 10" width="100%"></td>
 </tr>
 </table>
 
@@ -103,7 +128,7 @@ flowchart TD
 ```text
 LIBA/
 ├── README.md
-├── LICENSE_NOTE.txt
+├── LICENSE
 ├── desktop_app/
 │   ├── liba_desktop.py
 │   ├── requirements.txt
@@ -120,8 +145,8 @@ LIBA/
 │   ├── HARDWARE_CONNECTIONS.md
 │   └── DEVELOPMENT_TIMELINE.md
 └── assets/
-    └── development/
-        └── project photos
+    ├── early-prototype/
+    └── final-prototype/
 ```
 
 ## Run the desktop controller
@@ -203,13 +228,12 @@ Enter the ESP32 IP address shown in its serial output, then connect using the de
 
 - Add a verified demonstration video or GIF.
 - Add a desktop application screenshot gallery.
-- Confirm and label early-prototype versus final-build photos.
 - Add a bill of materials and mechanical drawings, if available.
 - Test and document the complete mission on the physical robot.
 
 ## License
 
-The project currently has no selected open-source license. See [`LICENSE_NOTE.txt`](LICENSE_NOTE.txt). Until a license is added, do not assume the code is freely reusable.
+Released under the MIT License. See [`LICENSE`](LICENSE).
 
 ---
 
